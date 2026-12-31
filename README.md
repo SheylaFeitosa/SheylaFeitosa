@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sheyla Feitosa
 
-<!--
-**SheylaFeitosa/SheylaFeitosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de TI | IA aplicada, automação, construindo produtos digitais úteis e seguros com foco em segurança e usabilidade.
 
-Here are some ideas to get you started:
+## O que construo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Ferramentas de apoio à análise de software
+- Projeto em desenvolvimento de Sistema eletrônico para prontuário e agenda para clínica de acupuntura, com foco em usabilidade e privacidade, para uso simples no dia a dia
+- Automações e fluxos com IA aplicada ao trabalho
+
+## Agora
+
+Estudando e construindo soluções com IA, segurança e experiência do usuário. Sempre com dados fictícios em testes e revisão humana nas decisões.
+
+## LinkedIn
+
+[linkedin.com/in/sheylafeitosa](https://www.linkedin.com/in/sheylafeitosa)
